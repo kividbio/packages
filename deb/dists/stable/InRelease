@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 22:28:51 +0000
+Description: KiviDB packages, https://packages.kividb.io
+Label: KiviDB
+Origin: KiviDB
+Suite: stable
+MD5Sum:
+ 6ca9e8e4a4ac0c0ec77527f3212a9403             8135 main/binary-amd64/Packages
+ 78355e0d49035f4524fa79b9c1cc334a             2528 main/binary-amd64/Packages.gz
+ c47ceaa65db564fa80bc01069caee0de               81 main/binary-amd64/Release
+ 332869bae2b705c3ae2965a814002b8f             8135 main/binary-arm64/Packages
+ 0246ef4dcff5dc7e16cffaa37ac81245             2519 main/binary-arm64/Packages.gz
+ 8ff1e288d59c69b954b157b44e9300d5               81 main/binary-arm64/Release
+SHA1:
+ 8344d24685834a137eaf91296db00f183300ec82             8135 main/binary-amd64/Packages
+ b28bc79d5026f22dd26f1caed44ee4f0d9f4db61             2528 main/binary-amd64/Packages.gz
+ 3b74c26e699bf22ff5d34d3d7d7b58480c1ef3cc               81 main/binary-amd64/Release
+ 13cd008fc8a34ca04c2e375c65d3e94e7ee7a987             8135 main/binary-arm64/Packages
+ a06b2ede96840d3c019887a54ccf8cb24cc9ae79             2519 main/binary-arm64/Packages.gz
+ 22e1c3c98708ad04abb03ee1d2f4da08f738de28               81 main/binary-arm64/Release
+SHA256:
+ df765540390aa82fc3014a69671dac719076567963d347c09cb68d491412c95e             8135 main/binary-amd64/Packages
+ 0f0a42918e48cc3efb971499c44d4bc570ea731e6aed8146784c4d2c5602e455             2528 main/binary-amd64/Packages.gz
+ 107cf5edd7764cd3d5a212ea6aae77c9c6b1b49c70257d5461c649bd60fd95ff               81 main/binary-amd64/Release
+ 49093e0dcc9fed51cb20705c25897a70f170775dc26ae360d5903a37867e0c13             8135 main/binary-arm64/Packages
+ bf0682d217916914c6713bf792991d0d040c5fdf6705d32bb10f75bd131010e6             2519 main/binary-arm64/Packages.gz
+ fda03ab81e2f23b9647955b6ceb2d134b5e1049c2a183a3823a84acd2c1189ff               81 main/binary-arm64/Release
+SHA512:
+ bb56161c38d15e93d4e0ff5d11973b32c55fbcd3695d3174778a0e140e30cd9266994a41056901268c28ed9d2586c9bbd62c0de66ca1518290d8f2491e6fd34f             8135 main/binary-amd64/Packages
+ 82f5c7032957af72c72a0b1bcea9a1b3aed0b7aef09e8de5a2201279b0a3a545808bedea2de72992f9748978c1623bbea39f068678ddb1c56bc19755861ab37b             2528 main/binary-amd64/Packages.gz
+ 6ca922d0f1e7ed37c00e091c012e8d3eeedfa0a76d72054b8a50c35e3ff64ea2bfca830058dce719ff7be35929a23138a156006fc6311807ec11fe0e484af4b1               81 main/binary-amd64/Release
+ 66d20e7883b2526195fbd478013bd00cdcab7d27584362e5d460852c1a0a7e11c73e730a28f176aa1da7dfc25ad749f2c121171ddaa3eb3440cc5d453841aede             8135 main/binary-arm64/Packages
+ 8392e3941cb2e6df173475c48902543dfd6e43509de737d62da54529653ea71e68844cf6e64a0ca60851fed4c28527bff2f8f2de918bca1fc26cec5c8101a48e             2519 main/binary-arm64/Packages.gz
+ 32a682564977e508c26ad2f928b8728e1576bbe2ec1f7be480ecf928a92e4e195f44a1182a3484a62c645a3ae29db9509394dec062a78bbbec652c2404f2e2e4               81 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEZJIX3g9/19s9e6w64h2Pbt3l9IkFAms21yMACgkQ4h2Pbt3l
+9IkQIw//VjnvOqWK+zwJmOkQOc9WdvpfbBEXRdwdAT/6hUNsa7a6ZXonZjpeHcys
+G7q7gS3tQlKn5qNXHA194Yj2m/wW/KEgCHHKTdpGaajGhI869CV2kNzzxxBzKqCC
+XDSRRnTe+uCPT2uIRxh9vv+VO8m3TZViObF8CVcdbsQdE/PtWEdYmGkP64eNhBOz
+mUvzKU/gapoZgVtT78NwBpTbln5tCpxaCQn9wSo1blH8vcZYi6+NQ/oT350Gdk6K
+QoKFFQzXOG2jfSri/QlFYkSCfqBaQhw090y1yA5wrywfd4QOy29DneQCV+fv2H/C
+a3iVEWxwad2PI1n7MHcHXhdhqWbevxud991khZuuOKxhfYZiqoLVqBtaZD94nqLS
+WwLCMTKOOJmDmk942XXCw3tMJtCJDpUc4MWQ9DTSPZ0HWho/k+4rcm2FGyPbgP3G
+9kXz7SNWXS3i7DDK7fpdiULpxPjxReUfhO/LTwt2XvlV1TfZmkEa3urzwX1qNqMU
+qcFHjhY/qGFvqHw22NHaRHiogurdd9YdO9fSrD1LfrxDu/ZyOMM99TnWGGxoBLOW
+z+QAQl1tqn5LR21wWA78IiSf1SW3ryO9AahvKWd+L77UFzeNqdrH5gSny+Bce4TI
+lDUkZVdH8gMWZYUrj76jG2OofQUKTYaC8LnmolhxQ6iJFMT1DOM=
+=mn5h
+-----END PGP SIGNATURE-----

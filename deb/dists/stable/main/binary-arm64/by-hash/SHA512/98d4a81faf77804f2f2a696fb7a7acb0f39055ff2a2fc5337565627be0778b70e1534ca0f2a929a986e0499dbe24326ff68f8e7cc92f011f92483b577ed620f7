@@ -1,0 +1,168 @@
+Package: kividb-full
+Architecture: arm64
+Version: 1.3.0
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 23699
+Provides: kividb (= 1.3.0)
+Depends: libc6 (>= 2.34)
+Conflicts: kividb
+Replaces: kividb
+Filename: pool/main/k/kividb-full/kividb-full_1.3.0_arm64.deb
+Size: 7630752
+MD5sum: 104f2c686b35a5e1aa18fbd875d9fb34
+SHA1: 150bdb7332dc5e35a352357cc2c3e5bed73fa78e
+SHA256: bc28274abba771f2aed50102c5868c78d1aea64fe83d5314a3f23512e035252e
+SHA512: 98a3e63ad25b4378b0946032a9255934dc6457cc5157f553fca9ef279e898ccf73a821225084979f6de089ae7d72b91b5440fe1961afa3f9f594ea86f39c8036
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust. The full build, with Lua scripting (EVAL, FUNCTION) and TLS.
+License: AGPL-3.0-only
+
+Package: kividb-full
+Architecture: arm64
+Version: 1.3.1
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 24321
+Provides: kividb (= 1.3.1)
+Depends: libc6 (>= 2.34)
+Conflicts: kividb
+Replaces: kividb
+Filename: pool/main/k/kividb-full/kividb-full_1.3.1_arm64.deb
+Size: 7854254
+MD5sum: de41a177b9dce4a7e702ce1358d309d1
+SHA1: 125aa4a7023062e6da6478946873f7756d027c3b
+SHA256: f62e517b6f44795f3473425da4bd340d5d97a18a116ad4964e7f2b7e9112a2f8
+SHA512: 96130f36208b34e8ad1c8d004ef41b9dd8dd3939bb582d8c59bf91ecec753a3068def3e8a753d0cf41874be23685a159bb324201b48f2d718ec9ee4e59523352
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust. The full build, with Lua scripting (EVAL, FUNCTION) and TLS.
+License: AGPL-3.0-only
+
+Package: kividb-full
+Architecture: arm64
+Version: 1.3.2
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 24386
+Provides: kividb (= 1.3.2)
+Depends: libc6 (>= 2.34)
+Conflicts: kividb
+Replaces: kividb
+Filename: pool/main/k/kividb-full/kividb-full_1.3.2_arm64.deb
+Size: 7855832
+MD5sum: e2d6e08ddde1600e60bced773cae87c5
+SHA1: acc9f17e9d44b8b4c8f9056fd73838e53097aeba
+SHA256: e5af0b1aa4c88522ed586c5aef22733d1996b00cea8bea0c5b6d3b2db344668f
+SHA512: 29b8856afe3673001daa1503bd0b1df447a99d18322db9f0485f8b9e3ecba9ff9e166bf99115c49f056d94cd15cf8be0d4076f7add7da766bba69b4ab78c9a22
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust. The full build, with Lua scripting (EVAL, FUNCTION) and TLS.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.2.1
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 15679
+Depends: libc6 (>= 2.34)
+Filename: pool/main/k/kividb/kividb_1.2.1_arm64.deb
+Size: 6355944
+MD5sum: 055e20c530fc2d976f0bf77078464c16
+SHA1: 8934571bb29332edc3b0d52e5212ddd9c825a3a7
+SHA256: 16813376ed801b9509140b669c0ac73086a8bfc94f00aafc130d68832a0884ca
+SHA512: afbe233fa4609ee7412aed2934054901a682fa1dc61e0b68412276f0ccc17b3968a89195ed4e959b3a5c774bde1f291b1c50a6b569339695bd0abfd496b0b5ec
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.2.2
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 15739
+Depends: libc6 (>= 2.34)
+Filename: pool/main/k/kividb/kividb_1.2.2_arm64.deb
+Size: 6397174
+MD5sum: b8376973f4cd4e4b0ff6f035c4a0b95b
+SHA1: 336b375186309a498e8d16d38ea816eba58a0ac3
+SHA256: f5f5b050c7b42e6bedcad826fb1f1b359de8e1e3a481818bb7910662cf9e5deb
+SHA512: 576da2fe09fd4696a95a177ac92f05524bb8d44a17e33fca9b226122994f9c57031dc07c3070d2d6bea2329b9b7d18488c5c76102c6db4073666353ba9a845dc
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.2.3
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 15877
+Depends: libc6 (>= 2.34)
+Filename: pool/main/k/kividb/kividb_1.2.3_arm64.deb
+Size: 6465072
+MD5sum: 1082ee446ca8fe950304c4fcb58047c9
+SHA1: ddeecc20340d5eb4f1292f7d740aacaa39468753
+SHA256: abc1fbda52c7153605014eb07b2e811f85fc4cc191ff0cf46624b2ee35a1c3be
+SHA512: 82dfb4d5c011d9b5f25a9e439a04de0644597995a49cd20b109e4d13b7f0ef9ec9bc45b3292d34efd1488549728e0feaea82a3f7e7b46132065d4cef2aa12bb0
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.3.0
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 20999
+Depends: libc6 (>= 2.34)
+Conflicts: kividb-full
+Replaces: kividb-full
+Filename: pool/main/k/kividb/kividb_1.3.0_arm64.deb
+Size: 6850138
+MD5sum: bcdb13462d6d0d79c354ec28e136f85e
+SHA1: 852154711fae5b689fc0e5f87f886fe305b4be53
+SHA256: 9318c14b7da9f2ce96076717ee491c53a72d14a39fc46cf71d528a1f2767b3b3
+SHA512: b735505cd1505aa5272de2d3caa226bbaf1946c705569e0506afbae246e87085889bef3287755b9f33fd363f240051b6a302a4dbee11c5dfe1b469e67fb0de78
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.3.1
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 21608
+Depends: libc6 (>= 2.34)
+Conflicts: kividb-full
+Replaces: kividb-full
+Filename: pool/main/k/kividb/kividb_1.3.1_arm64.deb
+Size: 7032914
+MD5sum: 158d462af23f0085ce6f51e23349a4ac
+SHA1: e8175a3be4534a47f63bddbfd4f814fc09ac5653
+SHA256: 21caef4d8ecbeefe48c50e515ffce420432a99a7b11673b9503397f1915f1639
+SHA512: a37b8817d1abfd7e3f7692b4cce62a10820029121776f8cbae199bfe5d44c973570a2d7b5bfd59dcdd4939aef2490e9d1afb9d7e397e927d788a58955f92d97f
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
+Package: kividb
+Architecture: arm64
+Version: 1.3.2
+Priority: optional
+Maintainer: KIVIDB PRIVATE LIMITED <support@kividb.io>
+Installed-Size: 21609
+Depends: libc6 (>= 2.34)
+Conflicts: kividb-full
+Replaces: kividb-full
+Filename: pool/main/k/kividb/kividb_1.3.2_arm64.deb
+Size: 7034030
+MD5sum: 43bb57545518018ee085350a830c92b1
+SHA1: d5c6c23b37be6acd06cbe21e54a60b3806aa64f4
+SHA256: 2f93af79b8a5532f6a02413b400cbaadfcc4485c5ab9ad9752916a43dad80732
+SHA512: f1f123f1f452943a721a24f16a72fd1a964aa69beec23392b0a7c7fe2750c417c7a8d815050460e70a2d58416e4f20826b8f2737648cac6e1aef63ebdf07c411
+Homepage: https://github.com/kividbio/kividb
+Description: Fast Redis-compatible in-memory store written in Rust.
+License: AGPL-3.0-only
+
